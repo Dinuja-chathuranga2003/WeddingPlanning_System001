@@ -1,0 +1,6 @@
+adc@gmail.com,Photography,50000
+adc@gmail.com,Catering,75000
+adc@gmail.com,Decoration,20000
+adc@gmail.com,Music/DJ,25000
+vendor_test@mail.com,Photography,50000
+vendor_test@mail.com,Venue,150000

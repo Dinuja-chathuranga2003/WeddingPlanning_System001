@@ -1,0 +1,6 @@
+couple1@mail.com,121236,Couple
+vendro-test@mail.com,121236,Vendor
+bandaradinuja65@gmail.com,121236,Couple
+couple1@mail.com,121236,Couple
+vendor_test@mail.com,121236,Vendor
+abc10@gmail.com,121236,Couple

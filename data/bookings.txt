@@ -1,0 +1,6 @@
+akalankabandara629@gmail.com,adc@gmail.com,Photography,50000
+akalankabandara629@gmail.com,adc@gmail.com,Catering,75000
+couple1@mail.com,vendor_test@mail.com,Photography,50000
+couple1@mail.com,vendor_test@mail.com,Venue,150000
+vendro-acc@mail.com,adc@gmail.com,Catering,75000
+vendro-acc@mail.com,adc@gmail.com,Catering,75000
